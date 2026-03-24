@@ -1,0 +1,236 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Dec 4, 2025, 2:05:54 PM
+    Author     : username
+*/
+body{
+    background-color: #A23C4C;
+    font-family: 'Calibri';
+}
+.registration_form{
+    background-color:#ddadaf;
+    width: 30%;
+    margin: 1em auto;
+    padding: 1.5em;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px 2px #11662277;
+}
+input{
+    width: 96%;
+    margin: .5em auto;
+    margin-top: .1em;
+    padding: .5em .2em;
+    border: .1em solid #33885577;
+    border-radius: 5px;
+    outline-color: #ddadaf;
+    
+}
+label{
+    color: #116622;
+    font-size: .8em;
+}
+input[type='submit']{
+    width: 99%;
+    background-color: #c7777a;
+    border:none;
+    padding: 1em 0em;   
+}
+input[type='submit']:hover{
+    background-color: #d69b9d;    
+}
+input:hover{
+    box-shadow: 1px 1px 2px 0px #00aa0055;   
+}
+
+.navbar{
+    background-color:#ddadaf; 
+    margin: 0px;
+    box-shadow: 2px 2px 10px 2px #11662277;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.right-list{
+    text-align: right;
+    display: block;
+    width: 20%;
+    margin: 0px;
+    margin-left: auto;
+}
+.right-list li{
+    list-style-type: none;
+    display:inline-block;
+    padding: 1em;
+    color:#ffffff;
+}
+.right-list li:hover{
+    background-color: #ccccff;
+}
+a{
+    text-decoration: none;
+    color:#ffffff;
+}
+.title{
+    text-align: center;
+    color: #5577ff;
+    border-bottom: .5px solid;
+    padding: 1em;
+}
+.alert{
+    color:#ff5555;
+    text-align: center;
+    font-size: .8em;
+    font-weight: bold;  
+}
+.left-list{
+    text-align: left;
+    display: inline-block;
+    margin: 0px;
+    width: 80%;
+}
+.left-list li{
+    list-style-type: none;
+    display:inline-block;
+    padding: 1em;
+    color:#ffffff;
+}
+.left-list li:hover{
+    background-color:#9999ff;
+}
+.logo{
+    background-image: url('Mariniel.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0px;
+    padding: 0px;
+    width: 1em;
+    height: 100%;
+}
+.container{
+    background-color: #ddadaf;
+    width: 90%;
+    min-height: 60vh;
+    margin: auto;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    margin-top: 20px;
+    box-shadow: 1px 1px 2px 0px #005500f3;
+}
+.banner{
+    background-image: url('13512.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    height: 20vh;
+    width: 100%;
+    color: #ffffff;
+}
+.profile_pic{
+    position: relative;
+    z-index: 200;
+    width: 20vh;
+    height: 20vh;
+    background-color: #ffffff;
+    border-radius: 100px;
+    left: 10vh;
+    top: 5vh;
+    box-shadow: 1px 1px 5px 0px #005500f3;
+    background-image: url('pfp.jpg');
+    background-size: cover;
+}
+.container h2{
+    margin: 0px 0px;
+    position: relative;
+    top: 15vh;
+    left: 32vh;
+    font-size: 2em;
+}
+.post-container{
+    width: 75%;
+    margin: auto;
+    margin-top: 8vh;
+    padding: 5vh;
+}
+#post_area{
+    width: 99%;
+    resize:none;
+    border-radius: 15px;
+    box-sizing: border-box;
+    padding: 15px 15px;
+    height: 5em;
+}
+.post{
+    padding: 1em;
+    margin: 1em;
+    border-radius: 15px;
+    width: 94%;
+    background-color: #ddadaf;
+    color: #2b1213;
+}
+.post-pic{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-image: url('pfp.jpg');
+    background-size: cover;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin-right: 2vh;
+}
+.name{
+    font-weight: bold;
+}
+.top{
+    display: flex;
+    flex-direction: row;
+}
+.post-text{
+    padding: 5px 5px;
+}
+.user-posts{
+    background: rgb(0,0,0,0);
+    width: 80%;
+    min-height:40vh;
+    margin: auto;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    margin-top: 5vh;
+}
+.action-btn{
+    border-top: 1px solid;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.btns{
+    margin: 10px 20px;
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0);
+    min-width: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+}
+.btns:hover{
+    background-color: #7d7d7d;
+}
+.btn-icon{
+    margin-right: 5px;
+}
+.post-text{
+    font-size: larger;
+    margin: 2vh 0;
+}
+.pfp{
+    border-radius: 50%;
+}
